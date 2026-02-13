@@ -1,2 +1,7 @@
-# stunningguacamole
-Codespaces_Lab_2_GAS
+# Lab 1
+
+## Compile
+gcc -nostdlib -no-pie print_hello.s -o hello ./hello
+
+## Run
+./hello
